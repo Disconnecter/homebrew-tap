@@ -1,6 +1,6 @@
 cask "micstatusai" do
-  version "0.0.10"
-  sha256 "b49d00b14b892ff3d7b7863ff100e55ebc2ec9fd3aa2bd0c84fdc3ffeac45c56"
+  version "0.0.11"
+  sha256 "a9c321b36cb38a6b42e6409cafb91c3e9dc36b475a475434274e338cec4c689d"
 
   url "https://github.com/Disconnecter/MicStatusAI/releases/download/v#{version}/MicStatusAI-#{version}.zip"
   name "MicStatusAI"
